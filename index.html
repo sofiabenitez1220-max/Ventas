@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moda Femenina | Catálogo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 22px; }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .banner {
+      background: url('https://images.unsplash.com/photo-1520975916090-3105956dac38') center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .banner h2 {
+      background: rgba(0,0,0,0.5);
+      padding: 20px 30px;
+      border-radius: 10px;
+    }
+    .section {
+      padding: 50px 30px;
+    }
+    .section h3 {
+      margin-bottom: 25px;
+      font-size: 22px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .card .info {
+      padding: 15px;
+    }
+    .card h4 { font-size: 16px; margin-bottom: 5px; }
+    .card p { font-size: 14px; color: #777; }
+    .price { margin-top: 10px; font-weight: 600; }
+    footer {
+      background: #111;
+      color: #bbb;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Moda Femenina</h1>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Vestidos</a>
+    <a href="#">Conjuntos</a>
+    <a href="#">Abrigos</a>
+    <a href="#">Contacto</a>
+  </nav>
+</header><section class="banner">
+  <h2>Catálogo de Moda Femenina<br>Venta Mayorista y Minorista</h2>
+</section><section class="section">
+  <h3>Productos Destacados</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520974735194-6c6f0f0d1d9b" alt="Vestido">
+      <div class="info">
+        <h4>Vestido Elegante</h4>
+        <p>Disponible en varios colores</p>
+        <div class="price">$35.000</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="Conjunto">
+      <div class="info">
+        <h4>Conjunto Casual</h4>
+        <p>Ideal para uso diario</p>
+        <div class="price">$42.000</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31" alt="Campera">
+      <div class="info">
+        <h4>Abrigo Urbano</h4>
+        <p>Temporada otoño/invierno</p>
+        <div class="price">$58.000</div>
+      </div>
+    </div>
+  </div>
+</section><footer>
+  © 2026 Moda Femenina · Catálogo online
+</footer></body>
+</html>
